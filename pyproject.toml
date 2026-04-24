@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "travel-agent"
+version = "0.1.0"
+description = "Natural-language CLI travel research agent powered by Claude Opus 4.7"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.40.0",
+    "rich>=13.7.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+travel-agent = "travel_agent.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["travel_agent*"]
